@@ -1,0 +1,11 @@
+{
+  "iPhone12,3-d421ap": {
+    "device": "iPhone 11 Pro",
+    "url": "https://github.com/YourName/Ramdisk-Files/raw/main/Releases/iPhone10,6.zip"
+  },
+
+  "iPhone11,8-n841ap": {
+    "device": "iPhone XR",
+    "url": "https://github.com/YourName/Ramdisk-Files/raw/main/Releases/iPhone11,8.zip"
+  }
+}
