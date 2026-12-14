@@ -1,10 +1,10 @@
 {
-  "iPhone12,3-d421ap": {
+  "iPhone12,3": {
     "iOS": "17.6.1",
     "url": "https://github.com/iSGM-Tool/files/releases/download/New/iPhone12.3-17.6.1.zip"
   },
 
-  "iPhone11,8-n841ap": {
+  "iPhone11,8": {
     "iOS": "26.1",
     "url": "https://github.com/iSGM-Tool/Ramdisk-files/releases/download/Releases/iPhone11.8-n841ap.zip"
   }
